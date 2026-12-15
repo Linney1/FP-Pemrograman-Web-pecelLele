@@ -120,7 +120,7 @@ The app is server-rendered PHP. Every page is a separate entry point that loads 
 
 ![](images/image_1.png)
 
-### Home Page
+### Dashboard
 
 ![](images/image.png)
 
